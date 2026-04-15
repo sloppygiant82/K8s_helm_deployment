@@ -1,0 +1,10 @@
+frontend:
+  image: frontend-app
+  replicas: 1
+  port: 80
+  nodePort: 30007
+
+backend:
+  image: backend-app
+  replicas: 2
+  port: 5000
